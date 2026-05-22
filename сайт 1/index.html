@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Котико">
+    <meta name="keywords" content="гостиница для кошек, отель для котиков, передержка кошек, видеонаблюдение">
+    <meta name="description" content="Гостиница для кошек с видеонаблюдением в Санкт-Петербурге. Просторные номера, круглосуточный уход, ежедневные фотоотчеты.">
+    <title>Котико — Гостиница для кошек</title>
+    <link rel="icon" type="image/x-icon" href="heart.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <!-- Кнопка бургер -->
+    <button class="burger-btn" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" onclick="toggleMenu()">×</button>
+        <div class="info-item">
+            <img src="img/geo.png" alt="Иконка геолокации" class="header-icon">
+            <div class="info-text"><b>г. Санкт-Петербург,<br>ул. Ильюшина, дом 12</b></div>
+        </div>
+        <div class="info-item">
+            <img src="img/time.png" alt="Иконка времени" class="header-icon">
+            <div class="info-text"><b>Круглосуточно</b></div>
+        </div>
+        <div class="info-item">
+            <img src="img/call.png" alt="Иконка телефона" class="header-icon">
+            <div class="info-text"><b>+7 (905) 230-55-99</b></div>
+        </div>
+        <a href="#" class="insta-btn">
+            <img src="img/insta.png" alt="Instagram" class="insta-icon">
+            <span>kotikozoohotel</span>
+        </a>
+    </div>
+
+    <header class="header">
+        <div class="logo-block">
+            <a href="/">
+                <img src="img/logo.png" alt="Котико" class="logo-img">
+            </a>
+            <div class="logo-subtitle">отель для котиков</div>
+        </div>
+        
+        <div class="header-info">
+            <div class="info-item">
+                <img src="img/geo.png" alt="Иконка геолокации" class="header-icon">
+                <div class="info-text"><b>г. Санкт-Петербург,<br>ул. Ильюшина, дом 12</b></div>
+            </div>
+            <div class="info-item">
+                <img src="img/time.png" alt="Иконка времени" class="header-icon">
+                <div class="info-text"><b>Круглосуточно</b></div>
+            </div>
+            <div class="info-item">
+                <img src="img/call.png" alt="Иконка телефона" class="header-icon">
+                <div class="info-text"><b>+7 (905) 230-55-99</b></div>
+            </div>
+            <a href="#" class="insta-btn">
+                <img src="img/insta.png" alt="Instagram" class="insta-icon">
+                <span>kotikozoohotel</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-left">
+            <div class="paw-container">
+                <img src="img/lapka.png" alt="Лапка меню" class="img-lapka">
+                <img src="img/badge.png" alt="Любовь и забота" class="img-badge">
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-content">
+                <h1>Гостиница для кошек<br>с видеонаблюдением</h1>
+                <p>Будьте спокойны за вашего питомца, пока вы в отъезде</p>
+            </div>
+            <div class="hero-illustration">
+                <img src="img/cat.png" alt="Кот" class="cat-main-img">
+            </div>
+        </div>
+    </main>
+
+    <div class="features">
+        <div class="feature-item">
+            <img src="img/heart.png" class="foot-icon" alt="Сердечко">
+            <p>видеонаблюдение в режиме 24/7 и ежедневные фото/видеоотчет в мессенджеры</p>
+        </div>
+        <div class="feature-item">
+            <img src="img/heart.png" class="foot-icon" alt="Сердечко">
+            <p>просторные номера с окнами</p>
+        </div>
+        <div class="feature-item">
+            <img src="img/heart.png" class="foot-icon" alt="Сердечко">
+            <p>круглосуточное присутствие котоняни</p>
+        </div>
+    </div>
+
+    <section class="pricing">
+        <div class="pricing-header">
+            <h2>Номера и цены</h2>
+            <div class="discount-container">
+                <img src="img/discount.png" alt="Скидка" class="discount-img">
+                <span class="discount-text">Скидка 20% до<br>конца ноября!</span>
+            </div>
+        </div>
+
+        <div class="rooms-grid">
+            <div class="room-card">
+                <div class="room-image" data-room="1">
+                    <img src="img/room1.png" class="active" alt="Номер Стандарт">
+                    <img src="img/room1-2.png" alt="Номер Стандарт вид 2">
+                    <img src="img/room1-3.png" alt="Номер Стандарт вид 3">
+                    <button class="room-nav-btn prev-btn" onclick="changeSlide(this, -1)">
+                        <img src="img/left-arrow.png" alt="Назад">
+                    </button>
+                    <button class="room-nav-btn next-btn" onclick="changeSlide(this, 1)">
+                        <img src="img/right-arrow.png" alt="Вперед">
+                    </button>
+                </div>
+                <div class="room-info">
+                    <div class="room-title-row">
+                        <div class="title-sub"><b>Номер<br>"СТАНДАРТ"</b></div>
+                        <span class="price">700 руб./сутки</span>
+                    </div>
+                    <div class="room-details">
+                        <div class="detail-row">
+                            <span class="label">Размер номера</span>
+                            <span class="val">1500*1500*2100 см</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Размер домиков</span>
+                            <span class="val">32*32см<br>38*32 см</span>
+                        </div>
+                    </div>
+                    <button class="book-btn">Забронировать</button>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image" data-room="2">
+                    <img src="img/room2.png" class="active" alt="Номер Стандарт плюс">
+                    <img src="img/room2-2.png" alt="Номер Стандарт плюс вид 2">
+                    <img src="img/room2-3.png" alt="Номер Стандарт плюс вид 3">
+                    <button class="room-nav-btn prev-btn" onclick="changeSlide(this, -1)">
+                        <img src="img/left-arrow.png" alt="Назад">
+                    </button>
+                    <button class="room-nav-btn next-btn" onclick="changeSlide(this, 1)">
+                        <img src="img/right-arrow.png" alt="Вперед">
+                    </button>
+                </div>
+                <div class="room-info">
+                    <div class="room-title-row">
+                        <div class="title-sub"><b>Номер<br>"СТАНДАРТ +"</b></div>
+                        <span class="price">800 руб./сутки</span>
+                    </div>
+                    <div class="room-details">
+                        <div class="detail-row">
+                            <span class="label">Размер номера</span>
+                            <span class="val">1200*2200*2100 см</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Размер домиков</span>
+                            <span class="val">38*32 см</span>
+                        </div>
+                    </div>
+                    <button class="book-btn">Забронировать</button>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-image" data-room="3">
+                    <img src="img/room3.png" class="active" alt="Номер Люкс">
+                    <img src="img/room3-2.png" alt="Номер Люкс вид 2">
+                    <img src="img/room3-3.png" alt="Номер Люкс вид 3">
+                    <button class="room-nav-btn prev-btn" onclick="changeSlide(this, -1)">
+                        <img src="img/left-arrow.png" alt="Назад">
+                    </button>
+                    <button class="room-nav-btn next-btn" onclick="changeSlide(this, 1)">
+                        <img src="img/right-arrow.png" alt="Вперед">
+                    </button>
+                </div>
+                <div class="room-info">
+                    <div class="room-title-row">
+                        <div class="title-sub"><b>Номер<br>"ЛЮКС"</b></div>
+                        <span class="price">1000 руб./сутки</span>
+                    </div>
+                    <div class="room-details">
+                        <div class="detail-row">
+                            <span class="label">Размер номера</span>
+                            <span class="val">1200*3700*1500 см</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Размер домиков</span>
+                            <span class="val">32*32см<br>38*32 см</span>
+                        </div>
+                    </div>
+                    <button class="book-btn">Забронировать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Фотогалерея</h2>
+        <div class="gallery-container">
+            <div class="gallery-main">
+                <img id="main-img" src="img/gallery1.jpg" alt="Интерьер отеля">
+            </div>
+            <div class="gallery-side-wrap">
+                <div class="gallery-side">
+                    <div class="gallery-side-top">
+                        <div class="gallery-side-item">
+                            <img id="side-top-img" src="img/gallery2.jpg" alt="Интерьер отеля">
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-last">
+                    <img id="side-bot-img" src="img/gallery3.jpg" alt="Интерьер отеля">
+                </div>
+            </div>
+            <div class="gallery-controls">
+                <div class="gallery-arrows">
+                    <button class="nav-btn" onclick="changeGallerySlide(-1)">
+                        <img src="img/white-arrow-left.png" class="arrow-img" alt="Назад">
+                    </button>
+                    <button class="nav-btn" onclick="changeGallerySlide(1)">
+                        <img src="img/white-arrow-right.png" class="arrow-img" alt="Вперед">
+                    </button>
+                </div>
+                <div class="gallery-counter" id="gallery-counter">1 / 11</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="conditions">
+        <h2 class="conditions-main-title">Условия размещения</h2>
+        <div class="cond-row">
+            <div class="cond-left">
+                <h3>В стоимость проживания включено</h3>
+            </div>
+            <div class="cond-right">
+                <ul class="cond-list pink-dots">
+                    <li>наполнитель на выбор</li>
+                    <li>ежедневные игры и внимание</li>
+                    <li>ежедневный фото/видеоотчет</li>
+                    <li>лоток</li>
+                    <li>мисочки для корма и воды</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cond-row">
+            <div class="cond-left">
+                <h3>Рекомендации</h3>
+                <p class="cond-subtext">Чтобы ускорить период адаптации котика к новым условиям возьмите с собой</p>
+            </div>
+            <div class="cond-right">
+                <ul class="cond-list pink-dots">
+                    <li>лежанку</li>
+                    <li>любимую игрушку</li>
+                    <li>вещь с Вашим запахом</li>
+                    <li>немного наполнителя с его запахом</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cond-row">
+            <div class="cond-left">
+                <h3>Питание</h3>
+            </div>
+            <div class="cond-right">
+                <div class="cond-text-wrapper">
+                    <p class="cond-text">Корм необходимо принести с собой из расчета периода нахождения котика в нашей гостинице, согласно индивидуальному плану кормления.</p>
+                    <p class="cond-text">В случае, если корм закончится, по согласованию с Вами, мы купим корм. При выселении необходимо будет доплатить, согласно чеку за покупку.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cond-row no-border">
+            <div class="cond-left">
+                <h3 class="important-title">ВАЖНО!</h3>
+                <div class="cond-text-wrapper">
+                    <ul class="cond-list pink-dots">
+                        <li>Мы ежедневно наблюдаем за поведением и самочувствием Вашего котика!</li>
+                        <li>В случае любого отклонения от нормы, мы свяжемся с Вами!</li>
+                        <li>При необходимости и с Вашего согласия обратимся в ветеринарную клинику.</li>
+                        <li>При выселении необходимо будет доплатить за понесенные расходы, согласно чеку на оказание услуг.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="cond-right center-content">
+                <img src="img/cat-notice.png" alt="Важно" class="important-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <h2>Заявка на бронирование</h2>
+        <div class="booking-container">
+            <div class="booking-illustration">
+                <img src="img/booking-cat.png" alt="Котик бронирование" class="booking-cat-img">
+            </div>
+            <div class="booking-form-wrapper">
+                <form class="booking-form">
+                    <div class="form-grid">
+                        <input type="text" placeholder="Имя" required>
+                        <input type="text" placeholder="Дата заезда" required>
+                        <input type="tel" placeholder="Телефон" required>
+                        <input type="text" placeholder="Дата выезда" required>
+                        <input type="text" placeholder="Кличка животного" required>
+                        <input type="text" placeholder="Тип номера" required>
+                    </div>
+                    <input type="text" placeholder="Примечание" class="full-width-input">
+                    <button type="submit" class="submit-btn">Забронировать</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-top">
+            <h2>Всё о нас</h2>
+            <div class="about-value-text">
+                <p>Ценность нашей гостиницы в том, что вы можете полностью доверить нам заботу и уход за вашим котиком!</p>
+            </div>
+        </div>
+        <div class="about-content">
+            <div class="about-left">
+                <div class="about-question-box">
+                    <p>Где и с кем оставить своего котика на время отпуска?</p>
+                    <img src="img/cat-outline.png" alt="Силуэт кота" class="cat-outline-icon">
+                </div>
+            </div>
+            <div class="about-right">
+                <p>Многие из нас, планируя отпуск, или при необходимости уехать в командировку, или в период приезда гостей с аллергией и по другим причинам, сталкиваются с данным вопросом.</p>
+                <p>В маленьких городах этот вопрос решается благодаря помощи родственников и соседей, которые возьмут котика к себе или станут регулярно его навещать, чтобы покормить и уделить внимание.</p>
+                <p>В большом городе данная задача решается сложнее, т.к. из-за неблизких расстояний возникают неудобства ежедневно навещать Вашего котика. Данная ситуация негативно сказывается на режиме кормления и длительное отсутствие внимания является стрессом для животного.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="important-note">
+        <div class="important-note-content">
+            <img src="img/vat.png" alt="Важно" class="important-note-img">
+            <div class="important-note-text">
+                <h3>ВАЖНО!</h3>
+                <p>При необходимости медицинского наблюдения за больным котиком или после операции, для его безопасности, рекомендуем выбирать гостиницу при ветеринарной клинике, т.к. гостиница для кошек не является медицинским учреждением, а предоставляет услуги по временному содержанию животных.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="fears-section">
+        <h2>Страхи котовладельца</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Вдруг моя кошка почувствует себя плохо, а я на другом конце света и не могу ничего предпринять?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="accordion-content">
+                    <p>При малейшем отклонении от нормы поведения или состояния кошки, мы незамедлительно сообщим Вам. С Вашего согласия мы обратимся в ветеринарную клинику и сообщим о результатах осмотра и принятых ветеринарных решений (при необходимости Вы сможете лично переговорить с врачом).</p>
+                    <p>Если кошечке понадобится лечение, мы осуществим все необходимые действия. При выезде мы предоставим все документы и чеки на оплату услуг ветклиники.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Мою кошку посадят в номер и забудут о ней!</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Мы гарантируем ежедневное внимание, игры и фотоотчеты. Наши сотрудники находятся с котиками круглосуточно, никто не останется без заботы.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Мой котик боится замкнутых пространств!</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="accordion-content">
+                    <p>В нашем отеле просторные номера с окнами, где котик может наблюдать за происходящим на улице. Также мы предоставляем многоуровневые игровые комплексы.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Боюсь реакции на присутствие незнакомых котику людей!</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Наши сотрудники имеют большой опыт общения с кошками. Мы находим индивидуальный подход к каждому питомцу, даем время на адаптацию и не форсируем контакт, если котик пока не готов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <h2>Адрес и контакты</h2>
+        <p class="address">г. Санкт-Петербург, ул. Ключевая, д.32</p>
+        <div class="map-container" style="border:0; width:100%; height:400px;">
+            <iframe 
+                src="https://yandex.ru/map-widget/v1/?text=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2032&z=18" 
+                style="width:100%; height:100%;" 
+                allow="fullscreen"
+                title="Карта расположения гостиницы"
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Copyright © 2021</p>
+            <nav class="footer-nav">
+                <a href="#">Номера и цены</a>
+                <a href="#">Заявка на бронирование</a>
+                <a href="#">Оплатить</a>
+                <a href="#">Видеонаблюдение</a>
+                <a href="#">Всё о нас</a>
+            </nav>
+        </div>
+    </footer>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

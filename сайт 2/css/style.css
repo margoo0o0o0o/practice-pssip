@@ -1,0 +1,1096 @@
+/* ============================================ */
+/* БАЗОВЫЕ СТИЛИ */
+/* ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== БУРГЕР-МЕНЮ - ЗАФИКСИРОВАН ===== */
+.burger-btn {
+    display: none;
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 44px;
+    height: 44px;
+    background: #f48fb1;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    z-index: 1002;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.burger-btn:hover {
+    background: #e87ca0;
+    transform: scale(1.05);
+}
+
+.burger-btn span {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+/* Offcanvas стили */
+.offcanvas {
+    max-width: 280px !important;
+}
+
+.offcanvas-header {
+    background: linear-gradient(135deg, #f48fb1, #e87ca0);
+    color: white;
+    padding: 20px;
+}
+
+.offcanvas-body {
+    padding: 20px;
+}
+
+.offcanvas .info-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #ffe4ed;
+}
+
+.offcanvas .info-text {
+    font-size: 13px;
+}
+
+.offcanvas .insta-btn {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* ===== ШАПКА ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0 60px;
+    flex-wrap: wrap;
+}
+
+.logo-img { 
+    width: 180px;
+    transition: all 0.3s ease;
+}
+.logo-img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 5px 15px rgba(244, 143, 177, 0.4));
+}
+
+.logo-subtitle { 
+    font-size: 13px; 
+    color: #f48fb1; 
+    font-weight: 500; 
+}
+
+.header-info { 
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.info-item { 
+    display: flex; 
+    gap: 10px; 
+    align-items: center; 
+    font-size: 12px;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 12px;
+}
+.info-item:hover {
+    background-color: rgba(244, 143, 177, 0.1);
+    transform: translateX(5px);
+}
+.info-item:hover .header-icon {
+    transform: scale(1.15) rotate(5deg);
+}
+
+.header-icon { 
+    width: 22px;
+    transition: all 0.3s ease;
+}
+
+.insta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f48fb1;
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 10px rgba(244, 143, 177, 0.3);
+}
+.insta-btn:hover {
+    background: white;
+    color: #f48fb1;
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 8px 20px rgba(244, 143, 177, 0.5);
+    border: 1px solid #f48fb1;
+}
+
+.insta-icon {
+    width: 16px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    transition: all 0.3s ease;
+}
+.insta-btn:hover .insta-icon {
+    filter: invert(74%) sepia(18%) saturate(1914%) hue-rotate(303deg) brightness(101%) contrast(92%);
+}
+
+/* ===== ГЕРОЙ ===== */
+.hero {
+    padding-bottom: 80px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #2D2A24, #f48fb1);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-content p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #666;
+    max-width: 450px;
+}
+
+.cat-main-img {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    transition: all 0.4s ease;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+.cat-main-img:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(0 15px 30px rgba(244, 143, 177, 0.3));
+}
+
+/* Лапка с бейджем - всегда поверх друг друга */
+.paw-container { 
+    position: relative; 
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+.img-lapka { 
+    width: 100%; 
+    display: block; 
+}
+.img-badge {
+    position: absolute;
+    bottom: -20px;
+    left: 30px;
+    width: 140px;
+    transform: rotate(-8deg);
+    transition: all 0.3s ease;
+    animation: shimmer 3s ease infinite;
+}
+.img-badge:hover {
+    animation: none;
+    transform: rotate(0deg) scale(1.05);
+}
+
+@keyframes shimmer {
+    0% { filter: brightness(1); }
+    50% { filter: brightness(1.1) drop-shadow(0 0 5px #f48fb1); }
+    100% { filter: brightness(1); }
+}
+
+/* ===== ПРЕИМУЩЕСТВА ===== */
+.features {
+    padding: 40px 0;
+}
+
+.feature-item { 
+    display: flex; 
+    gap: 12px; 
+    align-items: start;
+    padding: 12px;
+    border-radius: 20px;
+    background: white;
+    transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+.feature-item:hover {
+    transform: translateX(8px) scale(1.01);
+    background: linear-gradient(135deg, #fff, #fff5f8);
+    box-shadow: 0 10px 25px rgba(244, 143, 177, 0.2);
+}
+
+.foot-icon { 
+    width: 30px;
+    transition: all 0.3s ease;
+}
+.feature-item:hover .foot-icon {
+    transform: scale(1.15) rotate(10deg);
+}
+
+.feature-item p { 
+    font-size: 13px; 
+    color: #555; 
+    line-height: 1.4;
+    margin: 0;
+}
+.feature-item:hover p {
+    color: #333;
+}
+
+/* ===== НОМЕРА И ЦЕНЫ ===== */
+.pricing {
+    padding: 60px 0 80px;
+}
+
+.pricing h2 {
+    font-size: 34px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #2D2A24, #f48fb1);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+
+.discount-container {
+    position: relative;
+    display: inline-block;
+    width: 260px;
+    animation: pulse 2s ease infinite;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+}
+.discount-container:hover {
+    animation: none;
+    transform: scale(1.03);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+.discount-img { width: 100%; }
+.discount-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+    width: 160px;
+}
+
+/* КАРТОЧКИ НОМЕРОВ */
+.room-card {
+    border: 1px solid #f0f0f0;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    background: white;
+    box-shadow: 0 15px 30px -8px rgba(0, 0, 0, 0.15);
+}
+.room-card:hover {
+    transform: translateY(-10px) scale(1.01);
+    box-shadow: 0 30px 50px -15px rgba(244, 143, 177, 0.4);
+    border-color: #f48fb1;
+}
+
+.room-image {
+    position: relative;
+    overflow: hidden;
+}
+.room-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: none;
+    transition: all 0.4s ease;
+}
+.room-image img.active {
+    display: block;
+}
+.room-card:hover .room-image img.active {
+    transform: scale(1.03);
+}
+
+/* СТРЕЛКИ - ТОЛЬКО ВАШИ КАРТИНКИ, БЕЗ ФОНА */
+.room-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+.room-nav-btn:hover {
+    transform: translateY(-50%) scale(1.15);
+}
+
+.prev-btn { left: 10px; }
+.next-btn { right: 10px; }
+
+.room-nav-btn img {
+    width: 30px !important;
+    height: auto !important;
+    display: block;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+.room-nav-btn:hover img {
+    filter: drop-shadow(0 4px 8px rgba(244, 143, 177, 0.5));
+}
+
+.room-info {
+    padding: 20px 15px;
+}
+
+.title-sub { font-size: 13px; color: #f48fb1; line-height: 1.3; }
+
+.price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f48fb1;
+    cursor: pointer;
+}
+
+.room-details { display: grid; gap: 12px; margin-top: 15px; }
+
+.detail-row { 
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+.detail-row .label { color: #999; }
+.detail-row .val { color: #333; text-align: right; }
+
+.book-btn {
+    background-color: #f48fb1;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 35px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 12px rgba(244, 143, 177, 0.3);
+}
+.book-btn:hover {
+    background: white;
+    color: #f48fb1;
+    transform: scale(1.02) translateY(-2px);
+    box-shadow: 0 8px 20px rgba(244, 143, 177, 0.5);
+    border: 1px solid #f48fb1;
+}
+
+/* ===== ГАЛЕРЕЯ ===== */
+.gallery {
+    padding: 60px 0 80px;
+}
+.gallery h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.carousel-item img {
+    height: 500px !important;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* Контейнер для счётчика и стрелок */
+.gallery-controls-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.gallery-counter {
+    font-size: 16px;
+    font-weight: 500;
+    color: #999;
+    background: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.gallery-arrows-wrapper {
+    display: flex;
+    gap: 12px;
+}
+
+.gallery-arrow-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f48fb1;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.gallery-arrow-btn:hover {
+    background: #e87ca0;
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(244, 143, 177, 0.4);
+}
+
+.gallery-arrow-btn img {
+    width: 18px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+/* Скрываем стандартные кнопки карусели */
+.carousel-control-prev,
+.carousel-control-next {
+    display: none !important;
+}
+
+/* ===== УСЛОВИЯ РАЗМЕЩЕНИЯ ===== */
+.conditions {
+    padding: 60px 0 80px;
+}
+.conditions-main-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.border-top {
+    border-top: 1px solid #ffe4ed;
+}
+.cond-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.cond-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+    transition: all 0.3s ease;
+}
+.cond-list li:hover {
+    transform: translateX(5px);
+    color: #333;
+}
+.pink-dots li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 7px;
+    height: 7px;
+    background-color: #f48fb1;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+.cond-list li:hover::before {
+    transform: scale(1.4);
+}
+.cond-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+.cond-text:hover {
+    color: #333;
+    transform: translateX(5px);
+}
+.important-title {
+    font-size: 22px !important;
+    margin-bottom: 20px !important;
+}
+.important-img {
+    max-width: 350px;
+    height: auto;
+    transition: all 0.4s ease;
+}
+.important-img:hover {
+    transform: scale(1.03) rotate(2deg);
+}
+
+/* ===== ЗАЯВКА ===== */
+.booking-section {
+    padding: 60px 0 80px;
+}
+.booking-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.booking-cat-img {
+    max-width: 350px;
+    width: 100%;
+    transition: all 0.4s ease;
+}
+.booking-cat-img:hover {
+    transform: translateY(-8px);
+}
+.booking-form-wrapper {
+    background: linear-gradient(135deg, #fdfdf0, #fff9eb);
+    padding: 35px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.1);
+}
+.booking-form-wrapper:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 25px 40px -12px rgba(244, 143, 177, 0.2);
+}
+.booking-form input, .booking-form select {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    padding: 10px 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+.booking-form input:focus, .booking-form select:focus {
+    border-bottom-color: #f48fb1;
+    transform: translateY(-2px);
+}
+.submit-btn {
+    background-color: #f48fb1;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 35px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    margin-top: 30px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+.submit-btn:hover {
+    background: white;
+    color: #f48fb1;
+    transform: scale(1.02) translateY(-2px);
+    border: 1px solid #f48fb1;
+}
+
+/* ===== ВСЁ О НАС ===== */
+.about-section {
+    padding: 60px 0;
+}
+.about-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+}
+.about-value-text {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    transition: all 0.3s ease;
+}
+.about-value-text:hover {
+    transform: translateX(10px);
+    color: #f48fb1;
+}
+.about-question-box {
+    background-image: url('../img/cat-outline.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    min-height: 240px;
+    transition: all 0.4s ease;
+}
+.about-question-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+.about-question-box p {
+    font-size: 16px;
+    font-weight: 700;
+    max-width: 220px;
+    line-height: 1.4;
+    padding: 30px;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+.about-question-box:hover p {
+    transform: translateX(8px);
+}
+.about-right p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+.about-right p:hover {
+    transform: translateX(5px);
+    color: #333;
+}
+
+/* ===== ВАЖНОЕ ПРИМЕЧАНИЕ ===== */
+.important-note {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #fff9fb, #fff0f5);
+    border-radius: 30px;
+    margin: 40px 0;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.1);
+}
+.important-note:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 45px -10px rgba(244, 143, 177, 0.25);
+}
+.important-note-img {
+    width: 260px;
+    height: auto;
+    transition: all 0.4s ease;
+}
+.important-note-img:hover {
+    transform: scale(1.05) rotate(3deg);
+}
+.important-note-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+.important-note-text h3:hover {
+    color: #f48fb1;
+    transform: translateX(5px);
+}
+.important-note-text p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    transition: all 0.3s ease;
+}
+.important-note-text p:hover {
+    transform: translateX(5px);
+    color: #333;
+}
+
+/* ===== КАРТА И КОНТАКТЫ ===== */
+.map-section {
+    padding-bottom: 50px;
+}
+.map-section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.map-section h2:hover {
+    transform: translateX(10px);
+    color: #f48fb1;
+}
+.address {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.address:hover {
+    transform: translateX(10px);
+    color: #333;
+}
+.address i {
+    transition: all 0.3s ease;
+}
+.address:hover i {
+    transform: scale(1.2);
+    color: #f48fb1;
+}
+.map-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+}
+.map-wrapper:hover {
+    transform: scale(1.01);
+    box-shadow: 0 25px 45px -10px rgba(244, 143, 177, 0.3);
+}
+.map-wrapper iframe {
+    width: 100%;
+    height: 400px;
+    display: block;
+    border: 0;
+}
+
+/* ===== ФУТЕР ===== */
+.footer {
+    padding: 25px 0 35px;
+    border-top: 1px solid #eee;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #999;
+}
+.footer-nav {
+    display: flex;
+    gap: 20px;
+}
+.footer-nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.footer-nav a:hover {
+    color: #f48fb1;
+    transform: translateY(-2px);
+}
+.footer-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #f48fb1, #e87ca0);
+    transition: width 0.3s ease;
+}
+.footer-nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 768px) {
+    .burger-btn {
+        display: flex;
+    }
+    
+    .header-info {
+        display: none;
+    }
+    
+    .header {
+        padding: 15px 0 30px;
+    }
+    
+    .logo-img {
+        width: 130px;
+    }
+    
+    .hero {
+        padding-bottom: 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    
+    .hero-content p {
+        font-size: 16px;
+    }
+    
+    /* Лапка с бейджем - как на десктопе */
+    .paw-container {
+        max-width: 300px;
+        margin: 0 auto 20px;
+    }
+    .img-badge {
+        width: 100px;
+        bottom: -15px;
+        left: 20px;
+    }
+    
+    .features {
+        padding: 20px 0;
+    }
+    
+    .pricing {
+        padding: 40px 0;
+    }
+    
+    .pricing h2 {
+        font-size: 28px;
+        display: block;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .discount-container {
+        width: 200px;
+        margin: 0 auto;
+        display: block;
+    }
+    
+    .room-image img {
+        height: 260px;
+    }
+    
+    .room-nav-btn img {
+        width: 24px !important;
+    }
+    
+    .gallery {
+        padding: 40px 0;
+    }
+    
+    .gallery h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+    .carousel-item img {
+        height: 320px !important;
+    }
+    
+    .gallery-counter {
+        font-size: 13px;
+        padding: 5px 15px;
+    }
+    
+    .gallery-arrow-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .gallery-arrow-btn img {
+        width: 14px;
+    }
+    
+    .conditions-main-title {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+    .conditions {
+        padding: 40px 0;
+    }
+    
+    .booking-section {
+        padding: 40px 0;
+    }
+    
+    .booking-section h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+    .booking-form-wrapper {
+        padding: 25px;
+    }
+    
+    .about-section {
+        padding: 40px 0;
+    }
+    
+    .about-section h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+    .about-value-text {
+        font-size: 16px;
+        text-align: center;
+        margin-top: 10px;
+    }
+    
+    .about-question-box {
+        min-height: 200px;
+        margin-bottom: 20px;
+    }
+    
+    .about-question-box p {
+        font-size: 14px;
+        padding: 25px;
+    }
+    
+    .important-note {
+        padding: 40px 20px;
+    }
+    
+    .important-note-img {
+        width: 180px;
+        margin-bottom: 15px;
+    }
+    
+    .map-section h2 {
+        font-size: 28px;
+    }
+    
+    .map-wrapper iframe {
+        height: 280px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    
+    .footer-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 26px;
+    }
+    
+    .paw-container {
+        max-width: 250px;
+    }
+    .img-badge {
+        width: 80px;
+        bottom: -12px;
+        left: 15px;
+    }
+    
+    .room-image img {
+        height: 220px;
+    }
+    
+    .room-nav-btn img {
+        width: 20px !important;
+    }
+    
+    .carousel-item img {
+        height: 240px !important;
+    }
+    
+    .booking-cat-img {
+        max-width: 200px;
+    }
+    
+    .important-img {
+        max-width: 250px;
+    }
+    
+    .map-wrapper iframe {
+        height: 220px;
+    }
+}
+
+/* Стили для тултипов и поповеров */
+.tooltip-inner {
+    background-color: #f48fb1;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+.tooltip.bs-tooltip-top .tooltip-arrow::before {
+    border-top-color: #f48fb1;
+}
+
+.popover {
+    border: none;
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+}
+.popover-header {
+    background-color: #f48fb1;
+    color: white;
+    border-radius: 12px 12px 0 0;
+    font-size: 14px;
+}
+.popover-body {
+    font-size: 13px;
+}
+
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+.modal-header {
+    background: linear-gradient(135deg, #f48fb1, #e87ca0);
+    color: white;
+}
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.progress {
+    background-color: #ffe4ed;
+    border-radius: 10px;
+    height: 10px;
+}
+.progress-bar {
+    background: linear-gradient(90deg, #f48fb1, #e87ca0);
+    border-radius: 10px;
+    transition: width 0.6s ease;
+}
